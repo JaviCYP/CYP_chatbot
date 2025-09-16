@@ -1,0 +1,70 @@
+[
+  {
+    "titulo": "SEAT / CUPRA",
+    "descripcion": "Fabricante automovilístico con sede en Martorell (España). SEAT se centra en vehículos accesibles y urbanos, mientras que CUPRA es su marca deportiva y de innovación, con fuerte apuesta por la electrificación."
+  },
+  {
+    "titulo": "Volkswagen Group",
+    "descripcion": "Uno de los mayores fabricantes de automóviles del mundo. Produce vehículos bajo diversas marcas (VW, Audi, SEAT, Porsche...) y está comprometido con la movilidad eléctrica, la innovación tecnológica y la sostenibilidad."
+  },
+  {
+    "titulo": "Mercedes Benz",
+    "descripcion": "Con la apertura de nuestra sede en Vitoria, comenzamos una nueva colaboración con Mercedes. CYP Core a hoy ha crecido más del 50%, consolidándonos como un socio estratégico clave con una metodología diferencial para empresas líderes como Mercedes Vitoria."
+  },
+  {
+    "titulo": "SMP",
+    "descripcion": "Multinacional de origen indio del sector automoción, especializada en componentes interiores y exteriores para vehículos. Proveedor Tier 1 de fabricantes como VW, Daimler o BMW."
+  },
+  {
+    "titulo": "Audi",
+    "descripcion": "Marca premium del Grupo Volkswagen, reconocida por su diseño, tecnología avanzada y enfoque en sostenibilidad. Líder en movilidad eléctrica y conducción autónoma en el segmento de alta gama."
+  },
+  {
+    "titulo": "Silence",
+    "descripcion": "Empresa española especializada en el diseño y fabricación de scooters eléctricos urbanos. Pionera en baterías intercambiables, orientada a la movilidad sostenible en ciudades europeas."
+  },
+  {
+    "titulo": "Scoobic",
+    "descripcion": "Startup andaluza dedicada al desarrollo de vehículos eléctricos de reparto urbano (last mile), con soluciones sostenibles y de bajo impacto para logística en entornos urbanos."
+  },
+  {
+    "titulo": "Galenicum",
+    "descripcion": "Compañía farmacéutica española centrada en el desarrollo, producción y distribución de medicamentos genéricos y productos nutricionales. Alta especialización en supply chain farmacéutico y calidad."
+  },
+  {
+    "titulo": "Pfizer",
+    "descripcion": "Multinacional farmacéutica líder global en investigación y desarrollo de medicamentos y vacunas. Ha tenido un papel clave en la innovación sanitaria y en la producción de soluciones terapéuticas avanzadas."
+  },
+  {
+    "titulo": "Balearia",
+    "descripcion": "Compañía naviera dedicada al transporte marítimo de pasajeros y mercancías, operando rutas entre península, Baleares, Canarias y norte de África. Referente en innovación sostenible con propulsión GNL."
+  },
+  {
+    "titulo": "Sesé",
+    "descripcion": "Multinacional española que ofrece soluciones logísticas completas, desde transporte y almacenaje hasta externalización de procesos industriales. Alta especialización en el sector automoción."
+  },
+  {
+    "titulo": "Inditex",
+    "descripcion": "Multinacional española del sector textil, matriz de marcas como Zara, Pull&Bear y Massimo Dutti. Líder mundial en fast fashion, con integración vertical de diseño, producción y distribución."
+  },
+  {
+    "titulo": "Schmitz Cargobull",
+    "descripcion": "Líder europeo en fabricación de semirremolques, carrocerías y soluciones telemáticas. Destaca por sus productos refrigerados y su apuesta por la conectividad de flotas."
+  },
+  {
+    "titulo": "AENA",
+    "descripcion": "Principal operador aeroportuario de España. Gestiona la mayoría de aeropuertos del país, además de tener presencia internacional. Se encarga de la planificación, operación y mantenimiento de infraestructuras aeroportuarias"
+  },
+  {
+    "titulo": "Truck&Wheel",
+    "descripcion": "Empresa especializada en servicios integrales de logística y transporte, incluyendo transporte terrestre nacional e internacional, gestión de flotas, y operaciones logísticas para el sector de automoción e industrial."
+  },
+  {
+    "titulo": "SEUR",
+    "descripcion": "Operador logístico líder en España, centrado en el transporte urgente nacional e internacional, comercio electrónico, y soluciones de última milla para empresas y particulares."
+  },
+  {
+    "titulo": "Airpharm",
+    "descripcion": "Compañía logística especializada en el transporte y gestión de productos farmacéuticos, biotecnológicos y sanitarios, cumpliendo con los más altos estándares de trazabilidad y condiciones térmicas."
+  }
+]
